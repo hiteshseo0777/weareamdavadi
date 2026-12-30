@@ -1,7 +1,7 @@
 /* We Are Amdavadi — site scripts (no dependencies). */
 var CONFIG = {
   whatsapp: "918140354824",              // international format, digits only
-  email: "hiteshrathodseo@gmail.com",
+  email: "bhumikarathod0777@gmail.com",
   formEndpoint: ""                        // optional: paste a form-service URL (see README). Empty = WhatsApp/email only.
 };
 
